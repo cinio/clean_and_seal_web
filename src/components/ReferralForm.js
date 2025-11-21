@@ -57,7 +57,7 @@ const ReferralForm = () => {
     }
 
     return (
-        <div className="max-w-5xl mx-auto p-6">
+        <div className="max-w-full p-6">
             {/* Form Card */}
             <div className="bg-white shadow-md rounded-md p-6 mb-8">
                 <h2 className="text-2xl font-semibold mb-6 text-gray-800">Communication Form</h2>

@@ -47,25 +47,27 @@ const ReferralTable = ({ refreshFlag, studentId }) => {
 
     return (
         <div className="overflow-x-auto">
-            <h2 className="text-xl font-semibold mb-4 text-gray-800">Referral History</h2>
+            <h2 className="text-xl font-semibold mb-4 text-gray-800">Communication History</h2>
             <div className="shadow-md rounded-lg overflow-hidden border border-gray-200">
-                <table className="min-w-full divide-y divide-gray-200">
+                <table className="min-w-full divide-y divide-gray-200 table-fixed">
                     <thead className="bg-gray-100">
                         <tr>
-                            <th className="px-4 py-2 text-left text-sm font-medium text-gray-700">Date Emailed</th>
+                            <th className="w-40 px-4 py-2 text-left text-sm font-medium text-gray-700">Date Emailed</th>
                             <th className="px-4 py-2 text-left text-sm font-medium text-gray-700">Notes</th>
-                            <th className="px-4 py-2 text-left text-sm font-medium text-gray-700">Created By</th>
-                            <th className="px-4 py-2 text-left text-sm font-medium text-gray-700">Action</th>
+                            <th className="w-32 px-4 py-2 text-left text-sm font-medium text-gray-700">Created By</th>
+                            <th className="w-36 px-4 py-2 text-left text-sm font-medium text-gray-700">Action</th>
                         </tr>
                     </thead>
                     <tbody className="bg-white divide-y divide-gray-200">
                         {referrals.map((r) => (
                             <tr key={r._id} className="hover:bg-gray-50">
-                                <td className="px-4 py-2 text-sm text-gray-700">
+                                <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
                                     {r.dateEmailed ? new Date(r.dateEmailed).toLocaleDateString() : ''}
                                 </td>
-                                <td className="px-4 py-2 text-sm text-gray-700">{r.notes}</td>
-                                <td className="px-4 py-2 text-sm text-gray-700">{r.createdBy}</td>
+                                <td className="px-4 py-2 text-sm text-gray-700 overflow-x-auto max-w-[400px]">
+                                    {r.notes}
+                                </td>
+                                <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">{r.createdBy}</td>
                                 <td className="px-4 py-2 flex gap-2">
                                     <button
                                         onClick={() => setEditingReferral(r)}

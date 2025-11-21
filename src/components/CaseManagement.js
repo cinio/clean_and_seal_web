@@ -173,13 +173,13 @@ const CaseManagement = () => {
                                     {row.typeOfReferral}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
-                                    {row.decayTooth || ""}
+                                    {row.decayTooth || "-----"}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
-                                    {row.painOrAbscess || ""}
+                                    {row.painOrAbscess || "-----"}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
-                                    {row.referralReason || ""}
+                                    {row.referralReason || "-----"}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
                                     {row.dateCalled
@@ -187,16 +187,16 @@ const CaseManagement = () => {
                                         : ""}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
-                                    {row.calledBy || ""}
+                                    {row.calledBy || "-----"}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
                                     {row.notes ? truncate(row.notes) : ""}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
-                                    {row.additionalNote ? truncate(row.additionalNote) : ""}
+                                    {row.additionalNote ? truncate(row.additionalNote) : "-----"}
                                 </td>
                                 <td className="px-4 py-2 text-sm text-gray-700 whitespace-nowrap">
-                                    {row.communication ? "Yes" : ""}
+                                    {row.communication ? "Yes" : "-----"}
                                 </td>
                             </tr>
                         ))}
